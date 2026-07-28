@@ -3,6 +3,9 @@
 Prototipo experimental de terror de vigilancia donde la webcam detecta hacia qué cámara mirás y esa atención afecta el avance de los enemigos.
 
 > **Estado:** prototipo jugable experimental. No usa assets finales, no incluye audio definitivo y no está afiliado a Five Nights at Freddy's ni a sus propietarios.
+> <img width="2564" height="1526" alt="WhatsApp Image 2026-07-27 at 17 56 14" src="https://github.com/user-attachments/assets/e2473e4c-d14a-445c-a77f-5378b398b617" />
+<img width="2626" height="1522" alt="WhatsApp Image 2026-07-27 at 17 56 53" src="https://github.com/user-attachments/assets/daa1f696-e6c7-42fd-86a6-520df3deec9b" />
+
 
 ## Índice
 
