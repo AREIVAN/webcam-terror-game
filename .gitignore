@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+models/*.task
+*.egg-info/
+/user_data/gaze_calibration.json
+/user_data/progress.json
+/user_data/gaze_calibration_3x3.json
