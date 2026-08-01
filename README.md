@@ -8,6 +8,8 @@ La entrega separa dos responsabilidades: `src/main.py` es el entrypoint de
 diagnóstico/calibración OpenCV y `src/pygame_main.py` es el shell de gameplay.
 El diagnóstico no forma parte del runtime jugable ni debe confundirse con una
 prueba de distribución o de release.
+<img width="2626" height="1522" alt="627485954-daa1f696-e6c7-42fd-86a6-520df3deec9b" src="https://github.com/user-attachments/assets/4cbf571f-3ee7-4b8b-8a71-9cf25516570d" />
+<img width="2564" height="1526" alt="627485956-e2473e4c-d14a-445c-a77f-5378b398b617" src="https://github.com/user-attachments/assets/00064bf8-36ec-4373-8abe-a13e92892a22" />
 
 ## Índice
 
